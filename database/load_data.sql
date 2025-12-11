@@ -1,0 +1,1 @@
+-- Data is loaded via Python scripts in code/sql_interface/load_into_db.py
